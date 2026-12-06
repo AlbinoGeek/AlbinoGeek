@@ -16,4 +16,3 @@ No build. Before a commit, run `gitleaks git --redact --no-banner` and check tha
 
 - The bio is first person and must match the canonical copy (`Rethunk-Tech/internal`, `internal-copy` skill); titles and company names are not paraphrased.
 - Every claim in the README is checkable: repos linked under "In the open" exist and are public.
-- Workflow actions stay pinned to a full commit SHA.
