@@ -1,0 +1,5 @@
+reconciled = "canon v0.1.0"
+
+[deviations]
+"patterns-docs-00002" = "GitHub profile README, not a software project"
+"patterns-docs-00004" = "GitHub profile README, not a software project"
